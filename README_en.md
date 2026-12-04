@@ -1,16 +1,25 @@
 # Convert Img To Katex
 
+> [!IMPORTANT]
+> **Maintenance Status: Legacy Project / Maintenance Only.**  
+> This 2019 TensorFlow 1.x project is retained for historical reference and is no longer actively developed. Some external model/dataset links and legacy dependencies may be outdated.
+>
+> **Current research by [Xiaofeng Shi (史晓峰)](https://xiaofengshi.com/) at Beijing Academy of Artificial Intelligence (BAAI)** focuses on domain foundation models, post-training, multimodal reasoning, and research agents:
+> - **[InstructReplay (arXiv:2611.32918)](https://github.com/xiaofengShi/InstructReplay)** — Preserving general assistant behavior during factual fine-tuning (`28.07 → 2.44 pp` forgetting)
+> - **[MechVQA / MechVL (ICML 2026)](https://github.com/xiaofengShi/MechVQA)** — Multimodal benchmark and RL-trained models for mechanical engineering drawings
+> - **[Website](https://xiaofengshi.com/)** · **[Research Index](https://xiaofengshi.com/research/)** · **[GitHub](https://github.com/xiaofengShi)** · **[Hugging Face](https://huggingface.co/XiaofengAlg)**
+
 ## Abstract
 
 **Implement an attention model that takes an image of a PDF math formula, and outputs the characters of the LaTeX source that generates the formula.**
 
 	This is a tensorflow implementation of the HarvardNLP paper: What You Get Is What You See: A Visual Markup Decompiler.
 The model graphic is here:
-<p align="center"><img src="http://lstm.seas.harvard.edu/latex/network.png" width="300"></p>
+<p align="center"><img src="./asset/model.png" alt="Image2Katex model architecture" width="720"></p>
 
 An example input is a rendered LaTeX formula:
 
-<p align="center"><img src="http://lstm.seas.harvard.edu/latex/results/website/images/119b93a445-orig.png"></p>
+<p align="center"><img src="./asset/demo.png" alt="Sample mathematical formula input" width="420"></p>
 
 The goal is to infer the LaTeX formula that can render such an image:
 

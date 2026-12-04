@@ -1,14 +1,14 @@
 # Img2Katex模型说明V2 
 
 > [!IMPORTANT]
-> **维护状态：历史项目 / maintenance only。** 本项目保留用于研究复现与社区参考，
-> 不再进行功能开发。其依赖栈和预训练模型下载链接可能已经过期；新用户应在隔离
-> 环境中使用，并优先查阅现有 Issue。
-
-> Xiaofeng Shi 当前的研究工作：
-> [GitHub 主页](https://github.com/xiaofengShi) ·
-> [个人网站](https://xiaofengshi.com/) ·
-> [Hugging Face](https://huggingface.co/XiaofengAlg)
+> **维护状态：历史项目 / Legacy & Maintenance Only。**
+> 本项目保留用于研究复现与社区参考，不再进行功能开发；其早期依赖栈和部分外部权重链接可能已失效，新用户请在隔离环境中使用并优先查阅现有 Issue。
+> *This 2019 repository is kept for historical reference only and is no longer actively maintained.*
+>
+> **史晓峰（Xiaofeng Shi）当前在北京智源人工智能研究院（BAAI）的研究聚焦于专业领域大模型、后训练、多模态推理与科研智能体：**
+> - **[InstructReplay (arXiv:2611.32918)](https://github.com/xiaofengShi/InstructReplay)** — Preserving general assistant behavior during factual fine-tuning (`28.07 → 2.44 pp` forgetting)
+> - **[MechVQA / MechVL (ICML 2026)](https://github.com/xiaofengShi/MechVQA)** — Multimodal benchmark and RL-trained models for mechanical engineering drawings
+> - **[个人科研主页 xiaofengshi.com](https://xiaofengshi.com/)** · **[全部研究](https://xiaofengshi.com/research/)** · **[GitHub](https://github.com/xiaofengShi)** · **[Hugging Face](https://huggingface.co/XiaofengAlg)**
 
 ## 简介
 
@@ -48,7 +48,7 @@ g _ { \alpha \beta } = \frac { ( 1 + | \psi | ^ { 2 } ) \delta _ { \alpha \beta 
 
 对流程图进行解释说明
 
-对于输入的图片使用CNN网络进行特征提取，之后在高度方向上使用双向RNN，找到数据的前后依赖关系，对数据进行维度转换，之后使用GRU+attention进行解码器设计，对于Attention的计算方式可以参考相关博客文献[深度学习-Python-tutorial-LSTM-GRU-Attention](http://xiaofengshi.com/2018/11/27/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-Python-tutorial-LSTM-GRU-Attention/)。
+对于输入的图片使用CNN网络进行特征提取，之后在高度方向上使用双向RNN，找到数据的前后依赖关系，对数据进行维度转换，之后使用GRU+attention进行解码器设计，对于Attention的计算方式可以参考相关博客文献[深度学习-Python-tutorial-LSTM-GRU-Attention](https://xiaofengshi.com/2018/11/27/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-Python-tutorial-LSTM-GRU-Attention/)。
 
 ## 本项目代码说明
 
